@@ -25,6 +25,7 @@ Teaching materials, examples, exercises, and projects for an introductory Artifi
 * [Minimax game](HelpfulMaterials/TakeAwayGame.py)
 * [Course Part 1 Recap](HelpfulMaterials/Part1Recap.md)
 * [Bias Variance tradeoff: Overfitting and Underfitting](HelpfulMaterials/BiasVarianceTradeoff.ipynb)
+* [K Fold Cross Validation](HelpfulMaterials/KFoldCrossValidation.ipynb)
 
 ## 📊 Course Grading
 
