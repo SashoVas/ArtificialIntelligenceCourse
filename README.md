@@ -16,7 +16,7 @@ Teaching materials, examples, exercises, and projects for an introductory Artifi
 | **8**    | **Naive Bayes** | [Notebook](08_NaiveBayes.ipynb) | [Original Notes](Notes/Naive%20Bayes%20Classifier.pdf) |
 | **9**    | **Decision Tree** | [Notebook](09_DecisionTree.ipynb) | [Original Notes](Notes/Decision%20Tree.pdf) |
 | **10**    | **Clustering** | [Notebook](10_KMeans.ipynb) | [Original Notes](Notes/kMeans.pdf) |
-| **11**    | **Neural Networks** | Notebook | Original Notes |
+| **11**    | **Neural Networks** | [Notebook](11_NeuralNetworks.ipynb) | [Original Notes](Notes/Neural%20Networks.pdf) |
 
 ## 📌 Additional Resources
 
